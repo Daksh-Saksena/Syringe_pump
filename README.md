@@ -4,8 +4,7 @@ A smallish, mostly 3D printed syringe pump built around an Arduino Uno, a 28BYJ4
 The entire mechanical assembly is custom 3D printed, with a linear carriage that moves along an extrusion and pushes the syringe plunger. The servo is controlled using a potentiometer so that the flow rate can be adjusted while the pump is running.
 
 ## Why?
-
-For a larger prototype I am working on, I needed a way to move fluid through a system at a controlled rate. Instead of using a manually operated syringe or trying to control the flow by hand (basically impossible) , I wanted to build a small motorised mechanism that could push the syringe at a consistent speed.
+### This pump was also built for [ShuntWhisper](https://github.com/Daksh-Saksena/ShuntWhisper), where it was used to provide controlled fluid flow during bench testing of the thermal sensing system. 
 
 Commercial syringe pumps ARE VERRRYYYY expensive (60$+), especially when all I really needed was a relatively simple mechanism with adjustable flow. I decided to build 1 myself, using readily available electronics and 3D printed parts, combining the parts i and eshant had, we had all the parts so there was no need to buy anything!
 
